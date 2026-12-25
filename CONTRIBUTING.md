@@ -7,7 +7,7 @@ This is an open source project, so if you have suggestions for how this project 
 In general, I follow the "fork-and-pull" Git workflow:
 
 1.  **Fork and clone** the repo on GitHub.
-2.  **Configure and install** the dependencies `npm install`.
+2.  **Configure and install** the dependencies `bundle install`.
 3.  **Create** a new branch: `git checkout -b branch-name`.
 4.  **Commit** all your changes to your branch. Please write a [good commit message](https://chris.beams.io/posts/git-commit/).
 5.  **Push** your work back up to your fork.
